@@ -1,0 +1,16 @@
+name: roma_a_piedi
+description: Percorsi a piedi a Roma, 31 dicembre 2026 - 2 gennaio 2027.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+  url_launcher: ^6.3.0
+
+flutter:
+  uses-material-design: true
